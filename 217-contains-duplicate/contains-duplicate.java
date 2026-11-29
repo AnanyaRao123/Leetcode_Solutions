@@ -1,6 +1,9 @@
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> arr = new HashSet<>();
+        if(nums.length==0||nums.length==1){
+            return false;
+        }
+        Set<Integer> arr = new HashSet<>();
         for(int i : nums){
             if(!arr.add(i)){
                 return true;
