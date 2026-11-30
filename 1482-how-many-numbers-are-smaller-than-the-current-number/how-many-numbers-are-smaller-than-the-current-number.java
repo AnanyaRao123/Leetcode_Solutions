@@ -1,11 +1,10 @@
 class Solution {
     public int[] smallerNumbersThanCurrent(int[] nums) {
-        int n = nums.length;
-        int[] arr=new int[n];
+        int[] arr=new int[nums.length];
         int count=0;
-        for(int i=0;i<n;i++){
+        for(int i=0;i<nums.length;i++){
             count=0;
-            for(int j=0;j<n;j++){
+            for(int j=0;j<nums.length;j++){
                 if(j!=i&&nums[j]<nums[i])
                     count++;
             }
